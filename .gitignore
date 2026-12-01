@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# Paul Graham essays are copyrighted; fetched via download.py, never committed
+llm_benchmarks/data_sets/PaulGrahamEssays/*.txt
+# local eval outputs
+results_*/
